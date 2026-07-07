@@ -19,3 +19,6 @@ allow horae thermal_service:service_manager find;
 # Allow dumpstate to collect service diagnostics.
 allow horae dumpstate:fd use;
 allow horae dumpstate:fifo_file write;
+
+# gallery(platform_app)→horae binder for AI-editor perf-boost; observed AVC on the crDroid lane
+allow platform_app horae:binder call;
